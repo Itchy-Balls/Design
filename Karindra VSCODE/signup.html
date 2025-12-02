@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="syle.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Travel Guide</div>
+  <div class="menu"><a href="index.html">Home</a></div>
+</nav>
+
+<div style="padding-top:110px;display:flex;justify-content:center;">
+  <div class="about-form" style="max-width:420px;">
+    <h3>Create Account</h3>
+    <input id="signupName" placeholder="Full name">
+    <input id="signupEmail" type="email" placeholder="Email">
+    <input id="signupPass" type="password" placeholder="Password">
+    <button class="btn" onclick="handleSignup()">Sign Up</button>
+    <p style="text-align:center;margin-top:10px">Already have account? <a href="login.html">Login</a></p>
+  </div>
+</div>
+
+<script>
+function handleSignup(){
+  const name = document.getElementById('signupName').value.trim();
+  const email = document.getElementById('signupEmail').value.trim();
+  const pass = document.getElementById('signupPass').value.trim();
+  if(!name || !email || !pass){ alert('Isi semua form'); return; }
+  localStorage.setItem('userName', name);
+  localStorage.setItem('userEmail', email);
+  localStorage.setItem('userPass', pass);
+  alert('Akun dibuat. Silakan login.');
+  window.location.href = 'login.html';
+}
+</script>
+
+</body>
+</html>

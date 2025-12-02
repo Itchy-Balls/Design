@@ -1,0 +1,307 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("images/background-home.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+
+nav{
+  position:fixed;
+  left:0;right:0;top:0;
+  height:64px;
+  background: rgba(0,0,0,0.55);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 28px;
+  z-index:200;
+}
+nav .logo{color:#fff;font-weight:700;font-size:20px}
+nav .menu{display:flex;gap:20px;align-items:center}
+nav .menu a,
+nav .menu button{
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  background:transparent;
+  border:none;
+  cursor:pointer;
+  padding:8px 10px;
+}
+nav .menu a:hover,
+nav .menu button:hover{color:#2fd1c7}
+
+
+
+
+.hero-home {
+    height: 80vh;
+    background: url("est.png") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+.hero-more {
+    height: 50vh;
+    background: url("kuil1.png") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+
+.container{padding:40px 48px 80px 48px}
+.grid{
+  margin-top:20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(240px,1fr));
+  gap:22px;
+}
+
+.card{
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+  display:flex;
+  flex-direction:column;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(0,0,0,0.18)}
+.card img{width:100%;height:150px;object-fit:cover}
+.card .text{padding:12px;font-size:14px;color:#333}
+
+
+.center{display:flex;justify-content:center;margin-top:28px}
+.btn{
+  background:#2fd1c7;color:#fff;padding:10px 20px;border-radius:8px;border:none;cursor:pointer;font-weight:700;text-decoration:none;
+}
+.btn:hover{background:#25aca1}
+
+
+.more-hero{height:220px;background:url('kuil.jpg') center/cover;padding-top:80px;color:#fff;text-align:center}
+.back-home{display:inline-block;color:#222;font-weight:700;margin:20px 48px;text-decoration:none}
+
+
+.login-page{min-height:calc(100vh - 64px);display:flex;align-items:center;justify-content:center;padding-top:64px;background:#0f738c}
+.login-box{
+  width:340px;background:#fff;padding:22px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.18);
+}
+.login-box h2{text-align:center;margin-bottom:8px}
+.login-box p{font-size:13px;color:#666;text-align:center;margin-bottom:12px}
+.login-box input{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #ddd;background:#f6f6f6}
+.login-box .small{font-size:13px;color:#007b9d;text-align:right;cursor:pointer;margin-top:6px}
+.login-box .actions{margin-top:12px;display:flex;gap:10px;flex-direction:column}
+
+
+/* ============================
+   ABOUT PAGE STYLE
+   ============================ */
+
+.about-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 120px auto 50px auto;
+    background: #ffffffd5;
+    padding: 30px 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    backdrop-filter: blur(5px);
+}
+
+/* TITLE */
+.about-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.about-subtitle {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+/* PROFILE SECTION */
+.profile-box {
+    background: #f5f5f5;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-box img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #1abc9c;
+}
+
+.profile-info h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.profile-info p {
+    font-size: 15px;
+    color: #555;
+}
+
+/* FORM */
+.about-form label {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.about-form input,
+.about-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.about-form input:focus,
+.about-form textarea:focus {
+    border-color: #1abc9c;
+    box-shadow: 0 0 4px rgba(26, 188, 156, 0.4);
+}
+
+.about-form textarea {
+    height: 140px;
+    resize: none;
+}
+
+/* BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #1abc9c;
+    border: none;
+    color: white;
+    font-size: 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 600;
+}
+
+.submit-btn:hover {
+    background: #169d82;
+}
+
+/* FOOTER CONTACT */
+.contact-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 15px;
+    color: #444;
+}
+
+.contact-footer .icon {
+    font-size: 20px;
+    display: inline-block;
+    margin-right: 6px;
+    color: #1abc9c;
+    
+/* ============================
+   ABOUT PAGE STYLE
+   ============================ */
+
+/* NAVBAR */
+.contact-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px 25px;
+    background: #ffffffdc;
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e6e6e6;
+    z-index: 1000;
+}
+
+.contact-nav .nav-logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1abc9c;
+    text-decoration: none;
+}
+
+.contact-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.contact-navul li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.contact-nav ul li a:hover {
+    color: #1abc9c;
+}
+
+/* TOMBOL BACK */
+.back-btn {
+    position: fixed;
+    top: 70px;
+    left: 20px;
+    background: #1abc9c;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 15px;
+    z-index: 900;
+    transition: 0.2s;
+}
+
+.back-btn:hover {
+    background: #159c80;
+}
+
+}
+
+
+
+@media(max-width:700px){
+  .hero{padding-left:18px;padding-top:120px}
+  nav{padding:10px 14px}
+  .login-box{width:92%}
+  .about-container{padding:40px 18px}
+  
+}
